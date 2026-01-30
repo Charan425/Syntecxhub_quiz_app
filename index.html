@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Quiz Master</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-wrapper">
+    <!-- Home Screen -->
+    <div id="homeScreen" class="screen active">
+      <div class="home-container">
+        <div class="logo">📚 QUIZ MASTER</div>
+        <h1>Welcome to Quiz Master</h1>
+        <p class="subtitle">Test your knowledge with our comprehensive quiz platform</p>
+        
+        <div class="stats-preview">
+          <div class="stat-item">
+            <span class="stat-number" id="totalQuestions">10</span>
+            <span class="stat-label">Questions</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" id="difficulty">All</span>
+            <span class="stat-label">Levels</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" id="avgScore">-</span>
+            <span class="stat-label">Your Best</span>
+          </div>
+        </div>
+        
+        <button id="startBtn" class="btn btn-primary btn-large">Start Quiz</button>
+        <p class="info-text">Take your time and answer carefully. Good luck!</p>
+      </div>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quizScreen" class="screen">
+      <div class="quiz-header">
+        <div class="header-left">
+          <span class="logo-small">📚 QUIZ MASTER</span>
+        </div>
+        <div class="header-right">
+          <div class="progress-bar">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+          <span id="progressText" class="progress-text">1/2</span>
+        </div>
+      </div>
+
+      <div class="quiz-container">
+        <h2 id="question" class="question-title">Question text</h2>
+
+        <div id="options" class="options-grid">
+          <!-- options will come from JS -->
+        </div>
+
+        <div class="button-group">
+          <button id="submitBtn" class="btn btn-primary">Submit Answer</button>
+          <button id="nextBtn" class="btn btn-secondary" style="display:none;">Next Question</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Results Screen -->
+    <div id="resultsScreen" class="screen">
+      <div class="results-container">
+        <div class="results-header">
+          <h1>Quiz Complete!</h1>
+        </div>
+        <div class="score-display">
+          <div class="score-circle">
+            <span class="score-percentage" id="scorePercentage">0%</span>
+          </div>
+          <div class="score-details">
+            <p id="scoreText">Your Score: 0/2</p>
+            <p id="performanceText" class="performance">Great effort! Keep practicing.</p>
+          </div>
+        </div>
+        <button id="restartBtn" class="btn btn-primary btn-large">Take Quiz Again</button>
+        <button id="homeBtn" class="btn btn-secondary btn-large">Back to Home</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
